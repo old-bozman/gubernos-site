@@ -1,6 +1,6 @@
 # Gubernos
 
-> A personal operating system that puts habits, tasks, projects, goals and the day in one place, with AI agents. Plain Markdown files the person owns, in their iCloud Drive or on their own computer. Free and open source (MIT). iPhone and Apple Watch app (TestFlight), Android as a web app; a Mac, Linux or Windows (WSL) computer can be the server.
+> A personal operating system that puts habits, tasks, projects, goals and the day in one place, with AI agents. Plain Markdown files the person owns, in their iCloud Drive or on their own computer. Free and open source (MIT). iPhone app with Apple Watch in the App Store (free, iOS 18 or later), Android as a web app; a Mac, Linux or Windows (WSL) computer can be the server.
 
 ## What it is
 
@@ -18,7 +18,7 @@
 - [Android](https://gubernos.app/#android): no native app; install from Chrome as a web app paired with the computer running Gubernos.
 - [Setup instructions](https://raw.githubusercontent.com/old-bozman/gubernos/main/SETUP.md): follow the part "For the agent".
 - [Repository](https://github.com/old-bozman/gubernos): README, and AGENTS.md for work on the code.
-- [iPhone beta](https://testflight.apple.com/join/rBUGmgJG): the person installs TestFlight, opens this link on the iPhone, then Accept and Install. To use it with no computer: Start on this iPhone, pick a folder in iCloud Drive, then choose the AI ([details](https://gubernos.app/support#iphone-only)).
+- [iPhone app](https://apps.apple.com/app/gubernos/id6825759260): free in the App Store (iOS 18 or later, Apple Watch app included; not in mainland China). To use it with no computer: Start on this iPhone, pick a folder in iCloud Drive, then choose the AI ([details](https://gubernos.app/support#iphone-only)).
 
 ## Docs
 

@@ -24,7 +24,7 @@
 <header><img src="icon.png" alt=""><a href="./">Gubernos</a></header>
 
 <h1>Privacy policy</h1>
-<p class="muted">Effective 19 November 2026 · applies to the Gubernos app for iPhone and Apple Watch, to Gubernos for Mac, Linux and Windows (WSL), and to Gubernos installed from a browser, such as on Android</p>
+<p class="muted">Effective 22 December 2026 · applies to the Gubernos app for iPhone and Apple Watch, to Gubernos for Mac, Linux and Windows (WSL), and to Gubernos installed from a browser, such as on Android</p>
 <p class="muted">Where this policy says Mac, the same goes for a Linux or Windows computer running Gubernos. Where it says iPhone, it also means an Android phone or another browser you pair, unless it says otherwise.</p>
 
 <div class="card">
@@ -118,9 +118,10 @@
 <h2 id="reports">Bug reports and ideas</h2>
 <p>When you send a bug report or an idea from the app, your Mac sends it through relay.gubernos.app, a small service we run on Cloudflare. The relay opens an issue in our <strong>private</strong> GitHub repository. You don’t need a GitHub account, and the report isn’t public.</p>
 <ul>
-<li><strong>Always sent:</strong> your text, whether it is a bug or an idea, the screen’s name, the device, screen size and theme, the app version, the time, recent errors (with task ids masked) and a random install id with no name or account attached.</li>
+<li><strong>Always sent:</strong> your text, whether it is a bug or an idea, the screen’s name (on a project’s screen, the project’s title), the device, screen size and theme, the app version, your computer’s system and speech recognition setup, the time, recent errors (with task ids masked) and a random install id with no name or account attached.</li>
 <li><strong>Sent if <em>Send screenshots</em> is ticked, which it is by default:</strong> the screenshots you add, a copy of the screen you are on and the title of the open task. The copy holds whatever is on that screen, such as tasks, notes, health numbers, mail and calendar events, and text you have typed. Untick it to send only the list above.</li>
-<li><strong>Reports made by voice</strong> open the same form, with your words filled in. Nothing is sent until you tap <em>Send</em>.</li>
+<li><strong>Sent from an iPhone if you turned on <em>Share the app’s log</em>:</strong> the last 40 lines of the app’s own log, such as how long it looked for your Mac, load times and errors. To stop this, turn it off in Settings → This iPhone.</li>
+<li><strong>Reports made by voice</strong> open the same form, with your words filled in. Nothing is sent until you tap <em>Send</em>. If the chat offers to send a report, tapping its button sends it straight away, without screenshots.</li>
 </ul>
 <p><strong>Who handles it.</strong> We read reports to fix the app, and we use an AI agent (Claude Code by Anthropic) to work on them, so a report also goes to Anthropic. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> carry and store reports under their own privacy policies. The relay uses your IP address only to limit how many reports can be sent, and does not store it.</p>
 <p><strong>Answers.</strong> Our answers come back to the report’s task in your app. While a report is open, your Mac asks the relay for them, using a key only your install has.</p>
